@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales -->
+    <color name="color_primary">#3F51B5</color>
+    <color name="color_primary_dark">#303F9F</color>
+    <color name="color_primary_light">#E8EAF6</color>
+    <color name="color_on_primary">#FFFFFF</color>
+
+    <!-- Surfaces & textes -->
+    <color name="color_background">#F6F7FB</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_surface_subtle">#EEF0F6</color>
+    <color name="color_border">#DFE3EE</color>
+    <color name="color_text_primary">#1F2937</color>
+    <color name="color_text_secondary">#6B7280</color>
+    <color name="color_danger">#DC2626</color>
+    <color name="color_danger_light">#FEE2E2</color>
+
+    <!-- Mentions -->
+    <color name="mention_aucune">#9CA3AF</color>
+    <color name="mention_ajourne">#DC2626</color>
+    <color name="mention_passable">#D97706</color>
+    <color name="mention_assez_bien">#2563EB</color>
+    <color name="mention_bien">#059669</color>
+    <color name="mention_tres_bien">#7C3AED</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">Carnet de notes</string>
+
+    <!-- Communs -->
+    <string name="action_retour">Retour</string>
+    <string name="action_ajouter">Ajouter</string>
+    <string name="action_enregistrer">Enregistrer</string>
+    <string name="action_annuler">Annuler</string>
+    <string name="action_modifier">Modifier</string>
+    <string name="action_supprimer">Supprimer</string>
+    <string name="action_retirer">Retirer</string>
+    <string name="label_annee">Année</string>
+    <string name="label_semestre">Semestre</string>
+    <string name="label_moyenne_simple">Moyenne simple</string>
+    <string name="label_moyenne_ponderee">Moyenne pondérée</string>
+    <string name="label_mention">Mention</string>
+    <string name="placeholder_note">-- / 20</string>
+    <string name="mention_aucune">Aucune note</string>
+
+    <!-- Écran 1 : Enregistrement -->
+    <string name="enregistrement_badge">CN</string>
+    <string name="enregistrement_titre">Bienvenue sur Carnet de notes</string>
+    <string name="enregistrement_sous_titre">Entrez votre nom complet pour personnaliser votre espace et suivre vos moyennes.</string>
+    <string name="enregistrement_label_nom">Nom complet</string>
+    <string name="enregistrement_hint_nom">Ex. : Marie Dupont</string>
+    <string name="enregistrement_bouton">Commencer</string>
+    <string name="enregistrement_erreur_nom_vide">Veuillez saisir votre nom complet.</string>
+    <string name="enregistrement_erreur_nom_court">Le nom doit contenir au moins 2 caractères.</string>
+    <string name="enregistrement_note_premier_lancement">Cet écran n’apparaîtra qu’au premier lancement.</string>
+
+    <!-- Écran 2 : Accueil -->
+    <string name="accueil_salutation">Bonjour, %1$s</string>
+    <string name="accueil_sous_titre">Suivez vos années, semestres et résultats.</string>
+    <string name="accueil_titre_moyenne">Moyenne pondérée générale</string>
+    <string name="accueil_titre_section">Accès rapide</string>
+    <string name="accueil_carte_annees_titre">Années</string>
+    <string name="accueil_carte_annees_desc">Gérer vos années académiques</string>
+    <string name="accueil_carte_semestres_titre">Semestres</string>
+    <string name="accueil_carte_semestres_desc">Organiser vos semestres par année</string>
+    <string name="accueil_carte_cours_titre">Cours</string>
+    <string name="accueil_carte_cours_desc">Consulter notes, crédits et moyennes</string>
+    <plurals name="accueil_compteur_annees">
+        <item quantity="zero">Aucune année</item>
+        <item quantity="one">%d année</item>
+        <item quantity="other">%d années</item>
+    </plurals>
+    <plurals name="accueil_compteur_cours">
+        <item quantity="zero">Aucun cours</item>
+        <item quantity="one">%d cours</item>
+        <item quantity="other">%d cours</item>
+    </plurals>
+
+    <!-- Écran 3 : Années -->
+    <string name="annees_titre">Années académiques</string>
+    <string name="annees_sous_titre">Appuyez sur une année pour voir ses semestres.</string>
+    <string name="annees_vide_titre">Aucune année enregistrée</string>
+    <string name="annees_vide_message">Appuyez sur « Ajouter » pour créer votre première année académique.</string>
+    <string name="annees_dialog_titre">Nouvelle année</string>
+    <string name="annees_dialog_label">Libellé de l’année</string>
+    <string name="annees_dialog_hint">Ex. : 2026 - 2027</string>
+    <string name="annees_erreur_vide">Veuillez saisir un libellé d’année.</string>
+    <string name="annees_erreur_doublon">Cette année existe déjà.</string>
+    <string name="annees_ajoute_succes">Année ajoutée.</string>
+    <plurals name="annees_nb_semestres">
+        <item quantity="zero">Aucun semestre</item>
+        <item quantity="one">%d semestre</item>
+        <item quantity="other">%d semestres</item>
+    </plurals>
+
+    <!-- Écran 4 : Semestres -->
+    <string name="semestres_titre">Semestres</string>
+    <string name="semestres_sous_titre">Choisissez une année puis appuyez sur un semestre pour voir ses cours.</string>
+    <string name="semestres_vide_annees">Créez d’abord une année académique avant d’ajouter un semestre.</string>
+    <string name="semestres_vide_titre">Aucun semestre</string>
+    <string name="semestres_vide_message">Aucun semestre pour cette année. Appuyez sur « Ajouter » pour en créer un.</string>
+    <string name="semestres_dialog_titre">Nouveau semestre</string>
+    <string name="semestres_dialog_annee_format">Année : %1$s</string>
+    <string name="semestres_dialog_label">Libellé du semestre</string>
+    <string name="semestres_dialog_hint">Ex. : Semestre 1</string>
+    <string name="semestres_erreur_aucune_annee">Veuillez d’abord sélectionner une année.</string>
+    <string name="semestres_erreur_vide">Veuillez saisir un libellé de semestre.</string>
+    <string name="semestres_erreur_doublon">Ce semestre existe déjà pour cette année.</string>
+    <string name="semestres_ajoute_succes">Semestre ajouté.</string>
+    <plurals name="semestres_nb_cours">
+        <item quantity="zero">Aucun cours</item>
+        <item quantity="one">%d cours</item>
+        <item quantity="other">%d cours</item>
+    </plurals>
+
+    <!-- Écran 5 : Cours -->
+    <string name="cours_titre">Cours</string>
+    <string name="cours_astuce_appui_long">Appui long sur un cours pour modifier ou supprimer.</string>
+    <string name="cours_vide_annees">Aucune année disponible. Créez d’abord une année et un semestre.</string>
+    <string name="cours_vide_semestres">Aucun semestre pour cette année. Ajoutez un semestre pour gérer des cours.</string>
+    <string name="cours_vide_titre">Aucun cours</string>
+    <string name="cours_vide_message">Aucun cours dans ce semestre. Appuyez sur « Ajouter » pour en saisir.</string>
+    <string name="cours_credits_format">%1$d crédits</string>
+    <string name="cours_credit_singulier">%1$d crédit</string>
+    <string name="cours_options_titre">Options pour « %1$s »</string>
+    <string name="cours_supprimer_titre">Supprimer ce cours ?</string>
+    <string name="cours_supprimer_message">Voulez-vous vraiment supprimer « %1$s » ?</string>
+    <string name="cours_supprime_succes">Cours supprimé.</string>
+    <string name="cours_modifie_succes">Cours modifié.</string>
+    <string name="cours_dialog_modifier_titre">Modifier le cours</string>
+
+    <!-- Écran 6 : Ajout de cours -->
+    <string name="ajout_cours_titre">Ajouter des cours</string>
+    <string name="ajout_cours_sous_titre">Sélectionnez l’année et le semestre puis saisissez un ou plusieurs cours.</string>
+    <string name="ajout_cours_ajouter_ligne">+ Ajouter une ligne</string>
+    <string name="ajout_cours_ligne_titre">Cours #%1$d</string>
+    <string name="ajout_cours_label_nom">Nom du cours</string>
+    <string name="ajout_cours_hint_nom">Ex. : Programmation Java</string>
+    <string name="ajout_cours_label_credits">Crédits</string>
+    <string name="ajout_cours_hint_credits">Ex. : 4</string>
+    <string name="ajout_cours_label_note">Note /20</string>
+    <string name="ajout_cours_hint_note">Ex. : 14,5</string>
+    <string name="ajout_cours_erreur_annee">Aucune année disponible. Créez d’abord une année.</string>
+    <string name="ajout_cours_erreur_semestre">Aucun semestre pour cette année. Créez d’abord un semestre.</string>
+    <string name="ajout_cours_erreur_nom_vide">Le nom du cours est obligatoire.</string>
+    <string name="ajout_cours_erreur_credits_vide">Les crédits sont obligatoires.</string>
+    <string name="ajout_cours_erreur_credits_invalide">Entrez un entier supérieur à 0.</string>
+    <string name="ajout_cours_erreur_note_vide">La note est obligatoire.</string>
+    <string name="ajout_cours_erreur_note_invalide">Entrez une note entre 0 et 20.</string>
+    <plurals name="ajout_cours_succes">
+        <item quantity="one">%d cours enregistré.</item>
+        <item quantity="other">%d cours enregistrés.</item>
+    </plurals>
+</resources>
